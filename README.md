@@ -1,6 +1,7 @@
-	# Smart-Precision-Agriculture-Monitoring-and-Automated-Irrigation-System-using-LPC2129-and-IOT
+--> Smart-Precision-Agriculture-Monitoring-and-Automated-Irrigation-System-using-LPC2129-and-IOT
 
-	-> Our project maps
+     				-->OUR PROJECT MAP<--
+						
                     SMART AGRICULTURE SYSTEM
                              │
                              ▼
